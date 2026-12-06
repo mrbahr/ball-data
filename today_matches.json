@@ -4,7 +4,7 @@
             "id": 558815,
             "date": "2026-12-06T11:15:00+00:00",
             "status": {
-                "short": "NS"
+                "short": "LIVE"
             }
         },
         "league": {
@@ -23,8 +23,8 @@
             }
         },
         "goals": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
         }
     },
     {
@@ -32,7 +32,7 @@
             "id": 558499,
             "date": "2026-12-06T11:30:00+00:00",
             "status": {
-                "short": "NS"
+                "short": "HT"
             }
         },
         "league": {
@@ -51,8 +51,8 @@
             }
         },
         "goals": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
         }
     },
     {
@@ -79,8 +79,8 @@
             }
         },
         "goals": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
         }
     },
     {
@@ -169,34 +169,6 @@
     },
     {
         "fixture": {
-            "id": 558504,
-            "date": "2026-12-06T14:00:00+00:00",
-            "status": {
-                "short": "NS"
-            }
-        },
-        "league": {
-            "name": "Serie A",
-            "country": "Italy",
-            "logo": "https://crests.football-data.org/c111.png"
-        },
-        "teams": {
-            "home": {
-                "name": "SS Lazio",
-                "logo": "https://crests.football-data.org/110.png"
-            },
-            "away": {
-                "name": "Atalanta BC",
-                "logo": "https://crests.football-data.org/102.png"
-            }
-        },
-        "goals": {
-            "home": null,
-            "away": null
-        }
-    },
-    {
-        "fixture": {
             "id": 560675,
             "date": "2026-12-06T14:00:00+00:00",
             "status": {
@@ -244,6 +216,34 @@
             "away": {
                 "name": "Fulham FC",
                 "logo": "https://crests.football-data.org/63.png"
+            }
+        },
+        "goals": {
+            "home": null,
+            "away": null
+        }
+    },
+    {
+        "fixture": {
+            "id": 558504,
+            "date": "2026-12-06T14:00:00+00:00",
+            "status": {
+                "short": "NS"
+            }
+        },
+        "league": {
+            "name": "Serie A",
+            "country": "Italy",
+            "logo": "https://crests.football-data.org/c111.png"
+        },
+        "teams": {
+            "home": {
+                "name": "SS Lazio",
+                "logo": "https://crests.football-data.org/110.png"
+            },
+            "away": {
+                "name": "Atalanta BC",
+                "logo": "https://crests.football-data.org/102.png"
             }
         },
         "goals": {
