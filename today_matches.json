@@ -1,7 +1,7 @@
 [
     {
         "fixture": {
-            "id": 562014,
+            "id": 562023,
             "date": "2026-12-19T12:30:00+00:00",
             "status": {
                 "short": "FT"
@@ -14,45 +14,45 @@
         },
         "teams": {
             "home": {
-                "name": "Bristol City FC",
-                "logo": "https://crests.football-data.org/387.png"
+                "name": "Swansea City AFC",
+                "logo": "https://crests.football-data.org/72.png"
             },
             "away": {
-                "name": "Cardiff City FC",
-                "logo": "https://crests.football-data.org/715.png"
+                "name": "Preston North End FC",
+                "logo": "https://crests.football-data.org/1081.png"
+            }
+        },
+        "goals": {
+            "home": 1,
+            "away": 1
+        }
+    },
+    {
+        "fixture": {
+            "id": 560695,
+            "date": "2026-12-19T12:30:00+00:00",
+            "status": {
+                "short": "FT"
+            }
+        },
+        "league": {
+            "name": "Premier League",
+            "country": "England",
+            "logo": "https://crests.football-data.org/PL.png"
+        },
+        "teams": {
+            "home": {
+                "name": "Brentford FC",
+                "logo": "https://crests.football-data.org/402.png"
+            },
+            "away": {
+                "name": "Newcastle United FC",
+                "logo": "https://crests.football-data.org/67.png"
             }
         },
         "goals": {
             "home": 1,
             "away": 4
-        }
-    },
-    {
-        "fixture": {
-            "id": 562024,
-            "date": "2026-12-19T12:30:00+00:00",
-            "status": {
-                "short": "FT"
-            }
-        },
-        "league": {
-            "name": "Championship",
-            "country": "England",
-            "logo": "https://crests.football-data.org/ELC.png"
-        },
-        "teams": {
-            "home": {
-                "name": "Watford FC",
-                "logo": "https://crests.football-data.org/346.png"
-            },
-            "away": {
-                "name": "Bolton Wanderers FC",
-                "logo": "https://crests.football-data.org/60.png"
-            }
-        },
-        "goals": {
-            "home": 3,
-            "away": 2
         }
     },
     {
@@ -113,7 +113,7 @@
     },
     {
         "fixture": {
-            "id": 562023,
+            "id": 562014,
             "date": "2026-12-19T12:30:00+00:00",
             "status": {
                 "short": "FT"
@@ -126,45 +126,45 @@
         },
         "teams": {
             "home": {
-                "name": "Swansea City AFC",
-                "logo": "https://crests.football-data.org/72.png"
+                "name": "Bristol City FC",
+                "logo": "https://crests.football-data.org/387.png"
             },
             "away": {
-                "name": "Preston North End FC",
-                "logo": "https://crests.football-data.org/1081.png"
+                "name": "Cardiff City FC",
+                "logo": "https://crests.football-data.org/715.png"
             }
         },
         "goals": {
             "home": 1,
-            "away": 1
+            "away": 4
         }
     },
     {
         "fixture": {
-            "id": 560695,
+            "id": 562024,
             "date": "2026-12-19T12:30:00+00:00",
             "status": {
                 "short": "FT"
             }
         },
         "league": {
-            "name": "Premier League",
+            "name": "Championship",
             "country": "England",
-            "logo": "https://crests.football-data.org/PL.png"
+            "logo": "https://crests.football-data.org/ELC.png"
         },
         "teams": {
             "home": {
-                "name": "Brentford FC",
-                "logo": "https://crests.football-data.org/402.png"
+                "name": "Watford FC",
+                "logo": "https://crests.football-data.org/346.png"
             },
             "away": {
-                "name": "Newcastle United FC",
-                "logo": "https://crests.football-data.org/67.png"
+                "name": "Bolton Wanderers FC",
+                "logo": "https://crests.football-data.org/60.png"
             }
         },
         "goals": {
-            "home": 1,
-            "away": 4
+            "home": 3,
+            "away": 2
         }
     },
     {
@@ -225,6 +225,62 @@
     },
     {
         "fixture": {
+            "id": 565901,
+            "date": "2026-12-19T14:30:00+00:00",
+            "status": {
+                "short": "FT"
+            }
+        },
+        "league": {
+            "name": "Bundesliga",
+            "country": "Germany",
+            "logo": "https://crests.football-data.org/BL1.png"
+        },
+        "teams": {
+            "home": {
+                "name": "FC Augsburg",
+                "logo": "https://crests.football-data.org/16.png"
+            },
+            "away": {
+                "name": "SC Paderborn 07",
+                "logo": "https://crests.football-data.org/29.png"
+            }
+        },
+        "goals": {
+            "home": 3,
+            "away": 2
+        }
+    },
+    {
+        "fixture": {
+            "id": 565895,
+            "date": "2026-12-19T14:30:00+00:00",
+            "status": {
+                "short": "FT"
+            }
+        },
+        "league": {
+            "name": "Bundesliga",
+            "country": "Germany",
+            "logo": "https://crests.football-data.org/BL1.png"
+        },
+        "teams": {
+            "home": {
+                "name": "SV 07 Elversberg",
+                "logo": "https://crests.football-data.org/719.png"
+            },
+            "away": {
+                "name": "Hamburger SV",
+                "logo": "https://crests.football-data.org/7.png"
+            }
+        },
+        "goals": {
+            "home": 1,
+            "away": 1
+        }
+    },
+    {
+        "fixture": {
             "id": 565896,
             "date": "2026-12-19T14:30:00+00:00",
             "status": {
@@ -277,202 +333,6 @@
         "goals": {
             "home": 2,
             "away": 2
-        }
-    },
-    {
-        "fixture": {
-            "id": 565895,
-            "date": "2026-12-19T14:30:00+00:00",
-            "status": {
-                "short": "FT"
-            }
-        },
-        "league": {
-            "name": "Bundesliga",
-            "country": "Germany",
-            "logo": "https://crests.football-data.org/BL1.png"
-        },
-        "teams": {
-            "home": {
-                "name": "SV 07 Elversberg",
-                "logo": "https://crests.football-data.org/719.png"
-            },
-            "away": {
-                "name": "Hamburger SV",
-                "logo": "https://crests.football-data.org/7.png"
-            }
-        },
-        "goals": {
-            "home": 1,
-            "away": 1
-        }
-    },
-    {
-        "fixture": {
-            "id": 565901,
-            "date": "2026-12-19T14:30:00+00:00",
-            "status": {
-                "short": "FT"
-            }
-        },
-        "league": {
-            "name": "Bundesliga",
-            "country": "Germany",
-            "logo": "https://crests.football-data.org/BL1.png"
-        },
-        "teams": {
-            "home": {
-                "name": "FC Augsburg",
-                "logo": "https://crests.football-data.org/16.png"
-            },
-            "away": {
-                "name": "SC Paderborn 07",
-                "logo": "https://crests.football-data.org/29.png"
-            }
-        },
-        "goals": {
-            "home": 3,
-            "away": 2
-        }
-    },
-    {
-        "fixture": {
-            "id": 560696,
-            "date": "2026-12-19T15:00:00+00:00",
-            "status": {
-                "short": "FT"
-            }
-        },
-        "league": {
-            "name": "Premier League",
-            "country": "England",
-            "logo": "https://crests.football-data.org/PL.png"
-        },
-        "teams": {
-            "home": {
-                "name": "Manchester City FC",
-                "logo": "https://crests.football-data.org/65.png"
-            },
-            "away": {
-                "name": "Hull City AFC",
-                "logo": "https://crests.football-data.org/322.png"
-            }
-        },
-        "goals": {
-            "home": 2,
-            "away": 1
-        }
-    },
-    {
-        "fixture": {
-            "id": 562020,
-            "date": "2026-12-19T15:00:00+00:00",
-            "status": {
-                "short": "FT"
-            }
-        },
-        "league": {
-            "name": "Championship",
-            "country": "England",
-            "logo": "https://crests.football-data.org/ELC.png"
-        },
-        "teams": {
-            "home": {
-                "name": "Southampton FC",
-                "logo": "https://crests.football-data.org/340.png"
-            },
-            "away": {
-                "name": "Blackburn Rovers FC",
-                "logo": "https://crests.football-data.org/59.png"
-            }
-        },
-        "goals": {
-            "home": 3,
-            "away": 2
-        }
-    },
-    {
-        "fixture": {
-            "id": 560692,
-            "date": "2026-12-19T15:00:00+00:00",
-            "status": {
-                "short": "FT"
-            }
-        },
-        "league": {
-            "name": "Premier League",
-            "country": "England",
-            "logo": "https://crests.football-data.org/PL.png"
-        },
-        "teams": {
-            "home": {
-                "name": "Leeds United FC",
-                "logo": "https://crests.football-data.org/341.png"
-            },
-            "away": {
-                "name": "Fulham FC",
-                "logo": "https://crests.football-data.org/63.png"
-            }
-        },
-        "goals": {
-            "home": 3,
-            "away": 0
-        }
-    },
-    {
-        "fixture": {
-            "id": 562018,
-            "date": "2026-12-19T15:00:00+00:00",
-            "status": {
-                "short": "FT"
-            }
-        },
-        "league": {
-            "name": "Championship",
-            "country": "England",
-            "logo": "https://crests.football-data.org/ELC.png"
-        },
-        "teams": {
-            "home": {
-                "name": "Derby County FC",
-                "logo": "https://crests.football-data.org/342.png"
-            },
-            "away": {
-                "name": "Lincoln City FC",
-                "logo": "https://crests.football-data.org/1126.png"
-            }
-        },
-        "goals": {
-            "home": 1,
-            "away": 1
-        }
-    },
-    {
-        "fixture": {
-            "id": 562019,
-            "date": "2026-12-19T15:00:00+00:00",
-            "status": {
-                "short": "FT"
-            }
-        },
-        "league": {
-            "name": "Championship",
-            "country": "England",
-            "logo": "https://crests.football-data.org/ELC.png"
-        },
-        "teams": {
-            "home": {
-                "name": "Wrexham AFC",
-                "logo": "https://crests.football-data.org/404.png"
-            },
-            "away": {
-                "name": "Queens Park Rangers FC",
-                "logo": "https://crests.football-data.org/69.png"
-            }
-        },
-        "goals": {
-            "home": 2,
-            "away": 1
         }
     },
     {
@@ -589,6 +449,146 @@
     },
     {
         "fixture": {
+            "id": 562019,
+            "date": "2026-12-19T15:00:00+00:00",
+            "status": {
+                "short": "FT"
+            }
+        },
+        "league": {
+            "name": "Championship",
+            "country": "England",
+            "logo": "https://crests.football-data.org/ELC.png"
+        },
+        "teams": {
+            "home": {
+                "name": "Wrexham AFC",
+                "logo": "https://crests.football-data.org/404.png"
+            },
+            "away": {
+                "name": "Queens Park Rangers FC",
+                "logo": "https://crests.football-data.org/69.png"
+            }
+        },
+        "goals": {
+            "home": 2,
+            "away": 1
+        }
+    },
+    {
+        "fixture": {
+            "id": 562020,
+            "date": "2026-12-19T15:00:00+00:00",
+            "status": {
+                "short": "FT"
+            }
+        },
+        "league": {
+            "name": "Championship",
+            "country": "England",
+            "logo": "https://crests.football-data.org/ELC.png"
+        },
+        "teams": {
+            "home": {
+                "name": "Southampton FC",
+                "logo": "https://crests.football-data.org/340.png"
+            },
+            "away": {
+                "name": "Blackburn Rovers FC",
+                "logo": "https://crests.football-data.org/59.png"
+            }
+        },
+        "goals": {
+            "home": 3,
+            "away": 2
+        }
+    },
+    {
+        "fixture": {
+            "id": 560692,
+            "date": "2026-12-19T15:00:00+00:00",
+            "status": {
+                "short": "FT"
+            }
+        },
+        "league": {
+            "name": "Premier League",
+            "country": "England",
+            "logo": "https://crests.football-data.org/PL.png"
+        },
+        "teams": {
+            "home": {
+                "name": "Leeds United FC",
+                "logo": "https://crests.football-data.org/341.png"
+            },
+            "away": {
+                "name": "Fulham FC",
+                "logo": "https://crests.football-data.org/63.png"
+            }
+        },
+        "goals": {
+            "home": 3,
+            "away": 0
+        }
+    },
+    {
+        "fixture": {
+            "id": 562018,
+            "date": "2026-12-19T15:00:00+00:00",
+            "status": {
+                "short": "FT"
+            }
+        },
+        "league": {
+            "name": "Championship",
+            "country": "England",
+            "logo": "https://crests.football-data.org/ELC.png"
+        },
+        "teams": {
+            "home": {
+                "name": "Derby County FC",
+                "logo": "https://crests.football-data.org/342.png"
+            },
+            "away": {
+                "name": "Lincoln City FC",
+                "logo": "https://crests.football-data.org/1126.png"
+            }
+        },
+        "goals": {
+            "home": 1,
+            "away": 1
+        }
+    },
+    {
+        "fixture": {
+            "id": 560696,
+            "date": "2026-12-19T15:00:00+00:00",
+            "status": {
+                "short": "FT"
+            }
+        },
+        "league": {
+            "name": "Premier League",
+            "country": "England",
+            "logo": "https://crests.football-data.org/PL.png"
+        },
+        "teams": {
+            "home": {
+                "name": "Manchester City FC",
+                "logo": "https://crests.football-data.org/65.png"
+            },
+            "away": {
+                "name": "Hull City AFC",
+                "logo": "https://crests.football-data.org/322.png"
+            }
+        },
+        "goals": {
+            "home": 2,
+            "away": 1
+        }
+    },
+    {
+        "fixture": {
             "id": 564791,
             "date": "2026-12-19T15:15:00+00:00",
             "status": {
@@ -648,7 +648,7 @@
             "id": 558479,
             "date": "2026-12-19T17:00:00+00:00",
             "status": {
-                "short": "LIVE"
+                "short": "FT"
             }
         },
         "league": {
@@ -668,7 +668,63 @@
         },
         "goals": {
             "home": 1,
+            "away": 1
+        }
+    },
+    {
+        "fixture": {
+            "id": 565898,
+            "date": "2026-12-19T17:30:00+00:00",
+            "status": {
+                "short": "FT"
+            }
+        },
+        "league": {
+            "name": "Bundesliga",
+            "country": "Germany",
+            "logo": "https://crests.football-data.org/BL1.png"
+        },
+        "teams": {
+            "home": {
+                "name": "RB Leipzig",
+                "logo": "https://crests.football-data.org/721.png"
+            },
+            "away": {
+                "name": "Borussia Dortmund",
+                "logo": "https://crests.football-data.org/4.png"
+            }
+        },
+        "goals": {
+            "home": 2,
             "away": 0
+        }
+    },
+    {
+        "fixture": {
+            "id": 560700,
+            "date": "2026-12-19T17:30:00+00:00",
+            "status": {
+                "short": "FT"
+            }
+        },
+        "league": {
+            "name": "Premier League",
+            "country": "England",
+            "logo": "https://crests.football-data.org/PL.png"
+        },
+        "teams": {
+            "home": {
+                "name": "Liverpool FC",
+                "logo": "https://crests.football-data.org/64.png"
+            },
+            "away": {
+                "name": "Tottenham Hotspur FC",
+                "logo": "https://crests.football-data.org/73.png"
+            }
+        },
+        "goals": {
+            "home": 2,
+            "away": 1
         }
     },
     {
@@ -676,7 +732,7 @@
             "id": 564792,
             "date": "2026-12-19T17:30:00+00:00",
             "status": {
-                "short": "LIVE"
+                "short": "FT"
             }
         },
         "league": {
@@ -696,63 +752,7 @@
         },
         "goals": {
             "home": 1,
-            "away": 1
-        }
-    },
-    {
-        "fixture": {
-            "id": 560700,
-            "date": "2026-12-19T17:30:00+00:00",
-            "status": {
-                "short": "LIVE"
-            }
-        },
-        "league": {
-            "name": "Premier League",
-            "country": "England",
-            "logo": "https://crests.football-data.org/PL.png"
-        },
-        "teams": {
-            "home": {
-                "name": "Liverpool FC",
-                "logo": "https://crests.football-data.org/64.png"
-            },
-            "away": {
-                "name": "Tottenham Hotspur FC",
-                "logo": "https://crests.football-data.org/73.png"
-            }
-        },
-        "goals": {
-            "home": 0,
-            "away": 0
-        }
-    },
-    {
-        "fixture": {
-            "id": 565898,
-            "date": "2026-12-19T17:30:00+00:00",
-            "status": {
-                "short": "LIVE"
-            }
-        },
-        "league": {
-            "name": "Bundesliga",
-            "country": "Germany",
-            "logo": "https://crests.football-data.org/BL1.png"
-        },
-        "teams": {
-            "home": {
-                "name": "RB Leipzig",
-                "logo": "https://crests.football-data.org/721.png"
-            },
-            "away": {
-                "name": "Borussia Dortmund",
-                "logo": "https://crests.football-data.org/4.png"
-            }
-        },
-        "goals": {
-            "home": 1,
-            "away": 0
+            "away": 3
         }
     },
     {
@@ -760,7 +760,7 @@
             "id": 558793,
             "date": "2026-12-19T17:45:00+00:00",
             "status": {
-                "short": "LIVE"
+                "short": "FT"
             }
         },
         "league": {
@@ -779,8 +779,8 @@
             }
         },
         "goals": {
-            "home": 0,
-            "away": 0
+            "home": 1,
+            "away": 2
         }
     },
     {
@@ -788,7 +788,7 @@
             "id": 567388,
             "date": "2026-12-19T18:00:00+00:00",
             "status": {
-                "short": "NS"
+                "short": "FT"
             }
         },
         "league": {
@@ -807,8 +807,8 @@
             }
         },
         "goals": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
         }
     },
     {
@@ -816,7 +816,7 @@
             "id": 558481,
             "date": "2026-12-19T19:45:00+00:00",
             "status": {
-                "short": "NS"
+                "short": "LIVE"
             }
         },
         "league": {
@@ -835,36 +835,8 @@
             }
         },
         "goals": {
-            "home": null,
-            "away": null
-        }
-    },
-    {
-        "fixture": {
-            "id": 558799,
-            "date": "2026-12-19T20:00:00+00:00",
-            "status": {
-                "short": "NS"
-            }
-        },
-        "league": {
-            "name": "Eredivisie",
-            "country": "Netherlands",
-            "logo": "https://crests.football-data.org/ED.png"
-        },
-        "teams": {
-            "home": {
-                "name": "FC Utrecht",
-                "logo": "https://crests.football-data.org/676.png"
-            },
-            "away": {
-                "name": "SC Heerenveen",
-                "logo": "https://crests.football-data.org/673.png"
-            }
-        },
-        "goals": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 2
         }
     },
     {
@@ -872,7 +844,7 @@
             "id": 564793,
             "date": "2026-12-19T20:00:00+00:00",
             "status": {
-                "short": "NS"
+                "short": "LIVE"
             }
         },
         "league": {
@@ -891,8 +863,36 @@
             }
         },
         "goals": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
+        }
+    },
+    {
+        "fixture": {
+            "id": 558799,
+            "date": "2026-12-19T20:00:00+00:00",
+            "status": {
+                "short": "LIVE"
+            }
+        },
+        "league": {
+            "name": "Eredivisie",
+            "country": "Netherlands",
+            "logo": "https://crests.football-data.org/ED.png"
+        },
+        "teams": {
+            "home": {
+                "name": "FC Utrecht",
+                "logo": "https://crests.football-data.org/676.png"
+            },
+            "away": {
+                "name": "SC Heerenveen",
+                "logo": "https://crests.football-data.org/673.png"
+            }
+        },
+        "goals": {
+            "home": 0,
+            "away": 0
         }
     },
     {
@@ -900,7 +900,7 @@
             "id": 567391,
             "date": "2026-12-19T20:30:00+00:00",
             "status": {
-                "short": "NS"
+                "short": "LIVE"
             }
         },
         "league": {
@@ -919,8 +919,8 @@
             }
         },
         "goals": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 1
         }
     }
 ]
